@@ -19,6 +19,7 @@ Monorepo-style setup with two separate projects:
 - **Auth:** JWT access tokens (15 min) + rotating refresh tokens (30 days) via `@fastify/jwt`
 - **OAuth:** Google Sign-In (Google Identity Services + `google-auth-library`)
 - **AI:** Google Gemini API (`gemini-3.6-flash`) for text and receipt-photo categorization
+- **AI:** Ollama training own AI model instead of using API of Gemini 
 - **File upload:** `@fastify/multipart` (receipt photos)
 - **Email:** Gmail SMTP via `nodemailer` (verification codes)
 
